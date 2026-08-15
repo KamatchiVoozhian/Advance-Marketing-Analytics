@@ -1,0 +1,62 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ketchup
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote ketchup (15 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ketchup3
+
+
+NOTE: Read 15 rows from ketchup.
+NOTE: Wrote ketchup3 (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA ketchup3
+
+
+NOTE: Read 15 rows from ketchup3.
+NOTE: Wrote ketchup3 (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA ketchup3
+
+
+NOTE: Read 15 rows from ketchup3.
+NOTE: Wrote ketchup3 (15 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA ketchup3
+
+
+NOTE: Read 15 rows from ketchup3.
+NOTE: Wrote ketchup3 (15 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA FemaleCustomers
+
+
+NOTE: Read 15 rows from ketchup.
+NOTE: Wrote FemaleCustomers (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=ketchup3
+
+NOTE: PROC PRINT completed: 15 observations printed, 14 variables
+NOTE: PROC PRINT data=FemaleCustomers
+
+NOTE: PROC PRINT completed: 9 observations printed, 3 variables
