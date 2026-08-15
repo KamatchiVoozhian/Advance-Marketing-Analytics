@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-15T05:42:15Z",
+  "_captured_run_id": "r_b5b98651a3a24199ace04b5a0b60a8bd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ketchup (15 rows, 9 columns).",
+    "NOTE: Wrote ketchup3 (15 rows, 11 columns).",
+    "NOTE: Wrote ketchup3 (15 rows, 14 columns).",
+    "NOTE: Wrote FemaleCustomers (9 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 15 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

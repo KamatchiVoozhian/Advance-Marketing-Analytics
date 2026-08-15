@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ketchup_pricing",
+  "source_file": "Lab 2.sas",
+  "source_blob_sha": "8dc5ec38fd83f198404bd64f38e374b8afa91f9e",
+  "source_commit": "c9b353b301cb394a53955926b02c54979a45c2f9",
+  "notes": "Lab 2.sas builds a ketchup brand-choice panel (Heinz/Hunts/DelMonte prices, gender, purchase date, brand Choice) via PROC IMPORT + LIBNAME against the author's local SAS Studio home directory, then computes PriceDiff/logPrHeinz, recodes a 999 sentinel to missing, recodes gender to a numeric female flag, derives PurchaseDate/ReturnDate, and subsets FemaleCustomers. The import/libname block was replaced with a 15-row inline DATALINES sample matching the same columns; everything from 'Part3' onward is byte-identical to the original file, plus two PROC PRINT calls appended to surface the final datasets in the listing."
+}
